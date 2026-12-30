@@ -58,6 +58,16 @@ service zerda_oc /system/bin/sh /system/bin/zerda-oc.sh
     seclabel u:r:init:s0
     disabled
 
+# lower resolution for chosen programs and resources for a heavy program: off until Zerda features turns it on
+service zerda_focus /system/bin/sh /system/bin/zerda-focus.sh
+    class late_start
+    user root
+    group root system
+    seclabel u:r:init:s0
+    ioprio idle 7
+    priority 10
+    disabled
+
 # a clean end: the overclock stays allowed
 on shutdown
     rm /data/zerda/oc/running

@@ -32,3 +32,5 @@ named in its README. Nothing here has been run by anyone but the author.
 - BUILDING.md: what you must bring and the build order
 - docs/XDA-POST.md: post text with all source links
 - Kernel: https://github.com/as999X/android_kernel_samsung_goyawifi (branch `zerda-0.1`, GPL-2.0)
+
+- docs/USE.md: installing and using the ROM

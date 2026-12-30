@@ -66,6 +66,7 @@ programs)
 	[ $(c THEMES 1) = 1 ] || gone priv-app/ThemeStore priv-app/ThemeCenter
 	[ $(c SOUND 1) = 1 ] || gone priv-app/SoundAlive_70 priv-app/MultiSoundSetting
 	[ $(c STORAGE 1) = 1 ] || gone priv-app/StorageManager
+	[ $(c SAMSUNGKB 0) = 1 ] || gone app/SamsungIMEv3.5
 	sync; x=$($B df -m $M | $B tail -n 1 | $B awk '{print $(NF-2)}'); $B umount $M; end OK "$n parts left out, $x MB free in the system.";;
 data)
 	if [ $MODE = update ]; then

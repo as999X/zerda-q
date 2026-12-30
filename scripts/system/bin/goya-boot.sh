@@ -20,6 +20,7 @@ ls -t $D/last-* 2>/dev/null | tail -n +25 | while read f; do rm -f "$f"; done
 rm -f /data/data/com.zerda.features/files/memd.off    # a pause lasts until a restart
 start zerda_memd
 start zerda_oc
+start zerda_focus
 # room for memory that nobody touches (used from the next start on)
 F=$D/swap256
 for f in $D/swap2g $D/swap2g.new $D/swapfile; do [ -f $f ] && rm -f $f; done
@@ -33,6 +34,14 @@ if [ ! -f /data/adb/magisk/util_functions.sh ] && [ -d /system/etc/zerda/magisk 
 	pm path com.topjohnwu.magisk >/dev/null 2>&1 || say "Magisk: $(pm install /system/etc/zerda/Magisk.apk 2>&1 | tail -n 1)"
 fi
 
+# keyboard: the AOSP one is the default (Samsung's may be there too, but only by choice). Once: later choices of the person stay.
+[ "$(getprop persist.sys.zerda_kb)" = 1 ] || {
+	IM=com.android.inputmethod.latin/.LatinIME
+	if pm path com.android.inputmethod.latin >/dev/null 2>&1; then
+		ime enable $IM >/dev/null 2>&1; ime set $IM >/dev/null 2>&1
+		[ "$(settings get secure default_input_method)" = $IM ] && { setprop persist.sys.zerda_kb 1; say "keyboard: AOSP is the default"; } || say "keyboard: could not set the default"
+	fi
+}
 [ "$(getprop persist.sys.zerda_first)" = 1 ] || {
 	# animations at half length (Settings > Developer options can change it)
 	for k in window_animation_scale transition_animation_scale animator_duration_scale; do settings put global $k 0.5; done

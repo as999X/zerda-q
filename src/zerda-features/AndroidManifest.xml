@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.zerda.features" android:versionCode="8" android:versionName="3.1">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.zerda.features" android:versionCode="9" android:versionName="3.2">
   <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28"/>
   <uses-permission android:name="android.permission.CAMERA"/>
   <uses-permission android:name="android.permission.RECORD_AUDIO"/>
@@ -24,6 +24,8 @@
     </activity>
     <activity android:name=".Performance" android:label="@string/perf" android:parentActivityName=".Main" android:exported="false"/>
     <activity android:name=".Overclock" android:label="@string/oc" android:parentActivityName=".Main" android:exported="false" android:launchMode="singleTop"/>
+    <activity android:name=".Screen" android:label="@string/scr" android:parentActivityName=".Main" android:exported="false"/>
+    <activity android:name=".Ask" android:exported="false" android:excludeFromRecents="true" android:taskAffinity="" android:theme="@android:style/Theme.DeviceDefault.Dialog.NoActionBar"/>
     <activity android:name=".Awake" android:label="@string/awake" android:parentActivityName=".Main" android:exported="false"/>
     <activity android:name=".Test" android:label="@string/test" android:parentActivityName=".Main" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden"/>
     <activity android:name=".Full" android:exported="false" android:screenOrientation="nosensor" android:configChanges="orientation|screenSize|keyboardHidden" android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen"/>

@@ -1,6 +1,6 @@
 # Zerda-Q: touch interface (AROMA Installer, Apache-2.0).
 ini_set("rom_name", "Zerda-Q");
-ini_set("rom_version", "0.4 alpha");
+ini_set("rom_version", "0.5 alpha");
 ini_set("rom_author", "as999");
 ini_set("rom_device", "Galaxy Tab 3 Lite");
 ini_set("rom_date", "December 2026");
@@ -44,7 +44,8 @@ checkbox("Programs", "What is switched off here is left out.", "@apps", "program
   "Small extras", "Video trimmer, Korean font (Korean text then shows as boxes), English smart replies, German and French text selection. 10 MB. Playback stays", 1,
   "Themes", "Theme store and theme switching. 14 MB. The store may refuse this tablet anyway", 1,
   "Sound effects", "Equalizer and separate app sound. 8 MB. Their pages in Settings stop working without them", 1,
-  "Storage Manager", "The screen that frees up space. 8 MB", 1);
+  "Storage Manager", "The screen that frees up space. 8 MB", 1,
+  "Samsung keyboard", "Added to the AOSP keyboard, which is always there and is the one in use. The Samsung one is not the default: turn it on in Settings, General management, Language and input. 59 MB. It is the slower of the two", 0);
 
 selectbox("Google services", "Many programs from Google Play ask for one of them.", "@personalize", "google.prop",
   "microG", "Small and free. Uses little memory", 1,
@@ -71,7 +72,7 @@ selectbox("Root access", "", "@confirm", "root.prop",
 
 setvar("aurora", prop("programs.prop", "item.0.1")); setvar("via", prop("programs.prop", "item.0.2")); setvar("camera", prop("programs.prop", "item.0.3")); setvar("calc", prop("programs.prop", "item.0.4"));
 setvar("finder", prop("programs.prop", "item.0.5")); setvar("magn", prop("programs.prop", "item.0.6")); setvar("print", prop("programs.prop", "item.0.7"));
-setvar("access", prop("programs.prop", "item.0.8")); setvar("extras", prop("programs.prop", "item.0.9")); setvar("themes", prop("programs.prop", "item.0.10")); setvar("sound", prop("programs.prop", "item.0.11")); setvar("storage", prop("programs.prop", "item.0.12"));
+setvar("access", prop("programs.prop", "item.0.8")); setvar("extras", prop("programs.prop", "item.0.9")); setvar("themes", prop("programs.prop", "item.0.10")); setvar("sound", prop("programs.prop", "item.0.11")); setvar("storage", prop("programs.prop", "item.0.12")); setvar("skb", prop("programs.prop", "item.0.13"));
 setvar("google", "microg");
 if prop("google.prop", "selected.0") == "2" then setvar("google", "own"); endif;
 if prop("google.prop", "selected.0") == "3" then setvar("google", "none"); endif;
@@ -86,7 +87,7 @@ if getvar("mode") == "clean" then
 endif;
 setvar("root", "1");
 if prop("root.prop", "selected.0") == "2" then setvar("root", "0"); endif;
-writetmpfile("choice", "MODE=" + getvar("mode") + "\nAURORA=" + getvar("aurora") + "\nVIA=" + getvar("via") + "\nCAMERA=" + getvar("camera") + "\nCALC=" + getvar("calc") + "\nFINDER=" + getvar("finder") + "\nMAGNIFIER=" + getvar("magn") + "\nPRINT=" + getvar("print") + "\nGOOGLE=" + getvar("google") + "\nAPPS=" + getvar("apps") + "\nFAST=" + getvar("fast") + "\nPOOL=" + getvar("pool") + "\nROOT=" + getvar("root") + "\nACCESS=" + getvar("access") + "\nEXTRAS=" + getvar("extras") + "\nTHEMES=" + getvar("themes") + "\nSOUND=" + getvar("sound") + "\nSTORAGE=" + getvar("storage") + "\n");
+writetmpfile("choice", "MODE=" + getvar("mode") + "\nAURORA=" + getvar("aurora") + "\nVIA=" + getvar("via") + "\nCAMERA=" + getvar("camera") + "\nCALC=" + getvar("calc") + "\nFINDER=" + getvar("finder") + "\nMAGNIFIER=" + getvar("magn") + "\nPRINT=" + getvar("print") + "\nGOOGLE=" + getvar("google") + "\nAPPS=" + getvar("apps") + "\nFAST=" + getvar("fast") + "\nPOOL=" + getvar("pool") + "\nROOT=" + getvar("root") + "\nACCESS=" + getvar("access") + "\nEXTRAS=" + getvar("extras") + "\nTHEMES=" + getvar("themes") + "\nSOUND=" + getvar("sound") + "\nSTORAGE=" + getvar("storage") + "\nSAMSUNGKB=" + getvar("skb") + "\n");
 
 setvar("text", "Programs and settings stay.");
 if getvar("mode") == "clean" then

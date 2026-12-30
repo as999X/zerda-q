@@ -2,6 +2,14 @@
 
 "Tested" means run on the author's SM-T110. Most of this has not been.
 
+## 0.5 (2026-12-30)
+- New keyboard: the AOSP keyboard (LatinIME, version 10) with its native library is in the system and is the default
+  (set once, on the first start). The Samsung keyboard is removed unless chosen in the installer, and is then not the default.
+- Zerda features > Screen and heavy programs: lower resolution for chosen programs (480p / 360p / 280p / percent / own size,
+  same interface size, optional smoother enlarging with the graphics card); free resources for a program that works hard
+  (never / ask / by itself). Service `zerda-focus.sh`. Off by default. Tested only with simulated system commands, not on the tablet.
+- BUILDING.md and docs/USE.md rewritten.
+
 ## 0.4 (2026-12-30)
 - Memory service redesigned (see MEMORY.md): lz4 area off, zstd 100 MB, limit of programs off by default and counted
   by program, closing only when the device is choking, a visible program is never taken out.
