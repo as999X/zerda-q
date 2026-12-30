@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Розгін змушує процесор працювати понад межі, встановлені виробником. Це може спричинити зависання, втрату файлів і, в окремих випадках, незворотне пошкодження пристрою.</string>
+  <string name="oc_warn_backup">Спочатку створіть резервну копію файлів.</string>
+  <string name="oc_warn_gpu">Якщо на екрані з’являться смуги чи неправильні кольори, негайно вимкніть розгін.</string>
+  <string name="oc_warn_charger">Розгін під час заряджання нагріває акумулятор. Не залишайте пристрій під подушкою або на сонці.</string>
+  <string name="oc_note_hot">Температура досягла %1$d °C. Повернуто звичайну швидкість.</string>
+  <string name="oc_note_crash">Пристрій несподівано вимкнувся. Розгін вимкнено.</string>
+  <string name="oc_turn_on">Увімкнути</string>
+  <string name="oc_keep_normal">Звичайна швидкість</string>
+</resources>

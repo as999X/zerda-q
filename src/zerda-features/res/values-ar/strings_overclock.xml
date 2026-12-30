@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">كسر السرعة يشغّل المعالج فوق حدود الشركة المصنّعة. قد يسبب تجمدًا، أو فقدان ملفات، أو تلفًا دائمًا للجهاز في حالات نادرة.</string>
+  <string name="oc_warn_backup">خذ نسخة احتياطية من ملفاتك أولًا.</string>
+  <string name="oc_warn_gpu">إذا رأيت خطوطًا أو ألوانًا غريبة على الشاشة فأوقفه فورًا.</string>
+  <string name="oc_warn_charger">الشحن مع كسر السرعة يسخّن البطارية. لا تترك الجهاز تحت وسادة أو في الشمس.</string>
+  <string name="oc_note_hot">وصلت الحرارة إلى %1$d درجة مئوية، ورجعت السرعة إلى العادية.</string>
+  <string name="oc_note_crash">توقف الجهاز فجأة، فأُلغي كسر السرعة.</string>
+  <string name="oc_turn_on">تشغيل</string>
+  <string name="oc_keep_normal">إبقاء السرعة العادية</string>
+  <string name="oc">كسر السرعة</string>
+  <string name="oc_d">المعالج على 1387 ميغاهرتز بدل 1205</string>
+  <string name="oc_switch">المعالج على 1387 ميغاهرتز</string>
+  <string name="oc_s_on">يعمل</string>
+  <string name="oc_s_off">متوقف</string>
+  <string name="oc_s_testing">يجري اختبار المعالج</string>
+  <string name="oc_s_hot">متوقف مؤقتًا: البطارية ساخنة</string>
+  <string name="oc_s_none">هذه النواة لا تدعمه</string>
+  <string name="oc_failed">لم ينجح المعالج في السرعة الأعلى، أو توقف الجهاز فجأة. أعد تشغيل المفتاح للمحاولة من جديد.</string>
+  <string name="oc_ram">سرعة الرام</string>
+  <string name="oc_ram_off">العادية (533 ميجاهرتز)</string>
+  <string name="oc_ram_now">عن سرعة الرام</string>
+  <string name="oc_ram_note">تعمل بعد دقيقتين من تشغيل الجهاز. ميزة جديدة لم تجرب مع وضع السكون: إن أعاد الجهاز التشغيل تنطفئ وحدها.</string>
+  <string name="oc_warn_ram">خطأ في الذاكرة عند رفع سرعتها قد يتلف الملفات، ونادرا قد يمنع النظام من الإقلاع. نجحت 663 في فحص طويل على جهاز واحد وفشلت 689، وقد يختلف جهازك.</string>
+</resources>

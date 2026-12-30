@@ -1,0 +1,69 @@
+# zerda-pie: memory settings of LineageOS 24 for the SM-T110 (without them zram allocations fail
+# under load), written after ActivityManager has set its own.
+on property:sys.boot_completed=1
+    write /proc/sys/vm/min_free_kbytes 12288
+    write /proc/sys/vm/watermark_scale_factor ${zerda.mem.wmark}
+    start zerda_boot
+    start zerda_log
+
+on property:init.svc.zygote=running
+    start zerda_warm
+
+service zerda_boot /system/bin/sh /system/bin/goya-boot.sh
+    class late_start
+    user root
+    group root system
+    seclabel u:r:init:s0
+    ioprio idle 7
+    priority 10
+    oneshot
+    disabled
+
+# crashes and "not responding" only, in four small files that replace each other (Magisk/adb: /data/zerda)
+service zerda_log /system/bin/logcat -b crash,events -s -v time -f /data/zerda/crash.log -r 256 -n 4 am_crash:* am_anr:* am_low_memory:* am_kill:* DEBUG:* AndroidRuntime:*
+    class late_start
+    user root
+    group root system log
+    seclabel u:r:init:s0
+    ioprio idle 7
+    priority 10
+    disabled
+
+# memory: freezes, compresses and closes programs that were left (native/zerda-memd); numbers from Zerda features >
+# Performance. goya-boot.sh starts it
+service zerda_memd /system/bin/zerda-memd ${zerda.mem.limit} ${zerda.mem.apps} ${zerda.mem.pool} ${zerda.mem.reserve} ${zerda.mem.freeze} ${zerda.mem.fast}
+    class late_start
+    user root
+    group root system readproc
+    seclabel u:r:init:s0
+    ioprio idle 7
+    priority 10
+    disabled
+
+service zerda_warm /system/bin/sh /system/bin/goya-warm.sh
+    class late_start
+    user root
+    group root system
+    seclabel u:r:init:s0
+    ioprio idle 7
+    priority 10
+    oneshot
+    disabled
+
+# overclock, see goya-boot.sh
+service zerda_oc /system/bin/sh /system/bin/zerda-oc.sh
+    class late_start
+    user root
+    group root system
+    seclabel u:r:init:s0
+    disabled
+
+# a clean end: the overclock stays allowed
+on shutdown
+    rm /data/zerda/oc/running
+    rm /data/zerda/oc/ramrunning
+
+# the S4 port's Bluetooth writes its traffic log here (persist.bluetooth.btsnooplogmode)
+on post-fs-data
+    mkdir /data/log 0771 system log
+    mkdir /data/log/bt 0770 bluetooth bluetooth

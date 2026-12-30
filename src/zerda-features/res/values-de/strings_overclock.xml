@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Übertakten betreibt den Prozessor oberhalb der vom Hersteller festgelegten Grenzen. Es kann zu Abstürzen, Dateiverlust und in seltenen Fällen zu dauerhaften Schäden am Gerät führen.</string>
+  <string name="oc_warn_backup">Sichern Sie zuerst Ihre Dateien.</string>
+  <string name="oc_warn_gpu">Wenn Streifen oder falsche Farben auf dem Bildschirm erscheinen, schalten Sie es sofort aus.</string>
+  <string name="oc_warn_charger">Übertakten während des Ladens erhitzt den Akku. Lassen Sie das Gerät nicht unter einem Kissen oder in der Sonne liegen.</string>
+  <string name="oc_note_hot">Die Temperatur hat %1$d °C erreicht. Die normale Geschwindigkeit gilt wieder.</string>
+  <string name="oc_note_crash">Das Gerät wurde unerwartet beendet. Das Übertakten wurde ausgeschaltet.</string>
+  <string name="oc_turn_on">Einschalten</string>
+  <string name="oc_keep_normal">Normal lassen</string>
+</resources>

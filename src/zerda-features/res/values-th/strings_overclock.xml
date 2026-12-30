@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">การโอเวอร์คล็อกทำให้โปรเซสเซอร์ทำงานเกินขีดจำกัดที่ผู้ผลิตกำหนด อาจทำให้เครื่องค้าง ไฟล์สูญหาย และในบางกรณีที่พบได้น้อยอาจทำให้อุปกรณ์เสียหายถาวร</string>
+  <string name="oc_warn_backup">สำรองไฟล์ของคุณก่อน</string>
+  <string name="oc_warn_gpu">หากเห็นเส้นหรือสีผิดปกติบนหน้าจอ ให้ปิดทันที</string>
+  <string name="oc_warn_charger">การโอเวอร์คล็อกขณะชาร์จทำให้แบตเตอรี่ร้อน อย่าวางอุปกรณ์ไว้ใต้หมอนหรือกลางแดด</string>
+  <string name="oc_note_hot">อุณหภูมิถึง %1$d °C แล้ว กลับสู่ความเร็วปกติ</string>
+  <string name="oc_note_crash">อุปกรณ์หยุดทำงานกะทันหัน ปิดการโอเวอร์คล็อกแล้ว</string>
+  <string name="oc_turn_on">เปิด</string>
+  <string name="oc_keep_normal">ใช้ความเร็วปกติ</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">გადაჩქარება პროცესორს მწარმოებლის დადგენილ ზღვარს ზემოთ ამუშავებს. შესაძლოა გამოიწვიოს გაჭედვა, ფაილების დაკარგვა და იშვიათად მოწყობილობის შეუქცევადი დაზიანება.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">ჯერ შექმენით ფაილების სარეზერვო ასლი.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">თუ ეკრანზე ხაზებს ან არასწორ ფერებს ხედავთ, დაუყოვნებლივ გამორთეთ.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">დატენვისას გადაჩქარება აცხელებს ბატარეას. არ დატოვოთ მოწყობილობა ბალიშის ქვეშ ან მზეზე.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">ტემპერატურამ %1$d °C-ს მიაღწია. ჩვეულებრივი სიჩქარე დაბრუნდა.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">მოწყობილობა მოულოდნელად გაჩერდა. გადაჩქარება გამოირთო.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">ჩართვა</string>
+  <string name="oc_keep_normal">ჩვეულებრივი სიჩქარე</string>
+</resources>

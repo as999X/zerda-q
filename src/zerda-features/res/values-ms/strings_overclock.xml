@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overclock menjalankan pemproses melebihi had yang ditetapkan pengeluar. Ia boleh menyebabkan peranti membeku, kehilangan fail dan, dalam kes jarang, kerosakan kekal pada peranti.</string>
+  <string name="oc_warn_backup">Sandarkan fail anda dahulu.</string>
+  <string name="oc_warn_gpu">Jika anda melihat garisan atau warna yang salah pada skrin, matikan segera.</string>
+  <string name="oc_warn_charger">Overclock semasa mengecas memanaskan bateri. Jangan tinggalkan peranti di bawah bantal atau di bawah matahari.</string>
+  <string name="oc_note_hot">Suhu mencapai %1$d °C. Kelajuan biasa dipulihkan.</string>
+  <string name="oc_note_crash">Peranti berhenti tanpa dijangka. Overclock telah dimatikan.</string>
+  <string name="oc_turn_on">Hidupkan</string>
+  <string name="oc_keep_normal">Kekal biasa</string>
+</resources>

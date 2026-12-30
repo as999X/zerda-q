@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">オーバークロックはメーカーが定めた上限を超えてプロセッサを動作させます。フリーズやファイルの消失、まれに端末の恒久的な故障を引き起こす可能性があります。</string>
+  <string name="oc_warn_backup">先にファイルをバックアップしてください。</string>
+  <string name="oc_warn_gpu">画面に線や異常な色が表示されたら、すぐにオフにしてください。</string>
+  <string name="oc_warn_charger">充電中のオーバークロックは電池を発熱させます。端末を枕の下や直射日光の当たる場所に置かないでください。</string>
+  <string name="oc_note_hot">温度が%1$d °Cに達しました。通常の速度に戻しました。</string>
+  <string name="oc_note_crash">端末が予期せず停止しました。オーバークロックをオフにしました。</string>
+  <string name="oc_turn_on">オンにする</string>
+  <string name="oc_keep_normal">通常速度のまま</string>
+</resources>

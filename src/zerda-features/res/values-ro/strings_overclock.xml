@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overclocking-ul face ca procesorul să funcționeze peste limitele stabilite de producător. Poate provoca blocări, pierderea fișierelor și, în cazuri rare, deteriorarea permanentă a dispozitivului.</string>
+  <string name="oc_warn_backup">Faceți mai întâi o copie de rezervă a fișierelor.</string>
+  <string name="oc_warn_gpu">Dacă vedeți linii sau culori greșite pe ecran, dezactivați-l imediat.</string>
+  <string name="oc_warn_charger">Overclocking-ul în timpul încărcării încălzește bateria. Nu lăsați dispozitivul sub pernă sau la soare.</string>
+  <string name="oc_note_hot">Temperatura a ajuns la %1$d °C. S-a revenit la viteza normală.</string>
+  <string name="oc_note_crash">Dispozitivul s-a oprit neașteptat. Overclocking-ul a fost dezactivat.</string>
+  <string name="oc_turn_on">Activează</string>
+  <string name="oc_keep_normal">Viteză normală</string>
+</resources>

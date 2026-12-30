@@ -1,0 +1,34 @@
+set_progress(0);
+ui_print("Checking the zip (1 to 2 minutes)...");
+show_progress(0.10, "-90");
+run_program("/tmp/zq/busybox", "sh", "/tmp/zq/zerda-q.sh", "check");
+ifelse(file_getprop("/tmp/zq/check.prop", "status") == "OK",
+       ui_print("  " + file_getprop("/tmp/zq/check.prop", "message")),
+       (ui_print("ERROR: " + file_getprop("/tmp/zq/check.prop", "message")); abort("Stopped. Log: /tmp/zq/install.log")));
+ui_print("Writing the system (8 to 12 minutes)...");
+show_progress(0.65, "-600");
+run_program("/tmp/zq/busybox", "sh", "/tmp/zq/zerda-q.sh", "system");
+ifelse(file_getprop("/tmp/zq/system.prop", "status") == "OK",
+       ui_print("  " + file_getprop("/tmp/zq/system.prop", "message")),
+       (ui_print("ERROR: " + file_getprop("/tmp/zq/system.prop", "message")); abort("Stopped. Log: /tmp/zq/install.log")));
+ui_print("Setting up the programs...");
+show_progress(0.05, "-30");
+run_program("/tmp/zq/busybox", "sh", "/tmp/zq/zerda-q.sh", "programs");
+ifelse(file_getprop("/tmp/zq/programs.prop", "status") == "OK",
+       ui_print("  " + file_getprop("/tmp/zq/programs.prop", "message")),
+       (ui_print("ERROR: " + file_getprop("/tmp/zq/programs.prop", "message")); abort("Stopped. Log: /tmp/zq/install.log")));
+ui_print("Internal storage...");
+show_progress(0.10, "-60");
+run_program("/tmp/zq/busybox", "sh", "/tmp/zq/zerda-q.sh", "data");
+ifelse(file_getprop("/tmp/zq/data.prop", "status") == "OK",
+       ui_print("  " + file_getprop("/tmp/zq/data.prop", "message")),
+       (ui_print("ERROR: " + file_getprop("/tmp/zq/data.prop", "message")); abort("Stopped. Log: /tmp/zq/install.log")));
+ui_print("Start image...");
+show_progress(0.10, "-20");
+run_program("/tmp/zq/busybox", "sh", "/tmp/zq/zerda-q.sh", "start");
+ifelse(file_getprop("/tmp/zq/start.prop", "status") == "OK",
+       ui_print("  " + file_getprop("/tmp/zq/start.prop", "message")),
+       (ui_print("ERROR: " + file_getprop("/tmp/zq/start.prop", "message")); abort("Stopped. Log: /tmp/zq/install.log")));
+set_progress(1);
+ui_print(" ");
+ui_print("Finished.");

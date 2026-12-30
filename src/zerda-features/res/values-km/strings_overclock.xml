@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ការបង្កើនល្បឿនធ្វើឱ្យប្រព័ន្ធដំណើរការលើសដែនកំណត់របស់អ្នកផលិត។ វាអាចបណ្ដាលឱ្យគាំង បាត់ឯកសារ និងក្នុងករណីកម្រ ខូចឧបករណ៍ជាអចិន្ត្រៃយ៍។\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">បម្រុងទុកឯកសាររបស់អ្នកជាមុនសិន។\nBack up your files first.</string>
+  <string name="oc_warn_gpu">បើឃើញឆ្នូត ឬពណ៌ខុសលើអេក្រង់ សូមបិទភ្លាម។\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">ការបង្កើនល្បឿនពេលសាកធ្វើឱ្យថ្មក្ដៅ។ កុំទុកឧបករណ៍ក្រោមខ្នើយ ឬកណ្ដាលថ្ងៃ។\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">សីតុណ្ហភាពឡើងដល់ %1$d °C។ ល្បឿនធម្មតាត្រឡប់មកវិញ។\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">ឧបករណ៍ឈប់ភ្លាមៗ។ ការបង្កើនល្បឿនត្រូវបានបិទ។\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">បើក</string>
+  <string name="oc_keep_normal">ល្បឿនធម្មតា</string>
+</resources>

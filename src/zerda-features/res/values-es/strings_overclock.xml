@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">El overclocking hace funcionar el procesador por encima de los límites fijados por el fabricante. Puede provocar bloqueos, pérdida de archivos y, en casos raros, daños permanentes en el dispositivo.</string>
+  <string name="oc_warn_backup">Haz antes una copia de seguridad de tus archivos.</string>
+  <string name="oc_warn_gpu">Si ves líneas o colores extraños en la pantalla, desactívalo inmediatamente.</string>
+  <string name="oc_warn_charger">El overclocking durante la carga calienta la batería. No dejes el dispositivo bajo una almohada ni al sol.</string>
+  <string name="oc_note_hot">La temperatura llegó a %1$d °C. Se ha vuelto a la velocidad normal.</string>
+  <string name="oc_note_crash">El dispositivo se detuvo inesperadamente. El overclocking se ha desactivado.</string>
+  <string name="oc_turn_on">Activar</string>
+  <string name="oc_keep_normal">Mantener velocidad normal</string>
+</resources>

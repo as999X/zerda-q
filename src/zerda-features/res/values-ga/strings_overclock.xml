@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Cuireann ró-chlogáil an próiseálaí ag rith os cionn theorainneacha an déantóra. Is féidir léi reo, cailliúint comhad agus, go hannamh, damáiste buan don ghléas a chur faoi deara.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Déan cúltaca de do chomhaid ar dtús.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Má fheiceann tú línte nó dathanna míchearta ar an scáileán, múch í láithreach.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Téann ró-chlogáil le linn luchtaithe an cadhnra. Ná fág an gléas faoi philiúr ná faoin ngrian.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Shroich an teocht %1$d °C. Tá an gnáthluas ar ais.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Stop an gléas gan choinne. Múchadh an ró-chlogáil.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Cuir air</string>
+  <string name="oc_keep_normal">Gnáthluas</string>
+</resources>

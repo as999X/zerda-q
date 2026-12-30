@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Hız aşırtma, işlemciyi üreticinin belirlediği sınırların üzerinde çalıştırır. Donmalara, dosya kaybına ve nadir durumlarda cihazda kalıcı hasara yol açabilir.</string>
+  <string name="oc_warn_backup">Önce dosyalarınızı yedekleyin.</string>
+  <string name="oc_warn_gpu">Ekranda çizgiler veya yanlış renkler görürseniz hemen kapatın.</string>
+  <string name="oc_warn_charger">Şarj sırasında hız aşırtma pili ısıtır. Cihazı yastık altında veya güneşte bırakmayın.</string>
+  <string name="oc_note_hot">Sıcaklık %1$d °C’ye ulaştı. Normal hıza dönüldü.</string>
+  <string name="oc_note_crash">Cihaz beklenmedik şekilde durdu. Hız aşırtma kapatıldı.</string>
+  <string name="oc_turn_on">Aç</string>
+  <string name="oc_keep_normal">Normal hızda kal</string>
+</resources>

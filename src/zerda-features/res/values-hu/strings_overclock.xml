@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">A túlhajtás a processzort a gyártó által megadott határok fölött működteti. Lefagyást, fájlvesztést és ritka esetben a készülék maradandó károsodását okozhatja.</string>
+  <string name="oc_warn_backup">Előbb készítsen biztonsági mentést a fájljairól.</string>
+  <string name="oc_warn_gpu">Ha csíkokat vagy hibás színeket lát a képernyőn, azonnal kapcsolja ki.</string>
+  <string name="oc_warn_charger">A töltés közbeni túlhajtás melegíti az akkumulátort. Ne hagyja a készüléket párna alatt vagy napon.</string>
+  <string name="oc_note_hot">A hőmérséklet elérte a %1$d °C-ot. Visszaállt a normál sebesség.</string>
+  <string name="oc_note_crash">A készülék váratlanul leállt. A túlhajtás kikapcsolt.</string>
+  <string name="oc_turn_on">Bekapcsolás</string>
+  <string name="oc_keep_normal">Normál sebesség</string>
+</resources>

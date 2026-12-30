@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Оверклокувањето го тера процесорот да работи над границите на производителот. Може да предизвика замрзнување, губење датотеки и ретко трајно оштетување на уредот.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Прво направете резервна копија од датотеките.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Ако видите линии или погрешни бои на екранот, веднаш исклучете го.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Оверклокувањето при полнење ја загрева батеријата. Не оставајте го уредот под перница или на сонце.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Температурата достигна %1$d °C. Вратена е нормалната брзина.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Уредот неочекувано запре. Оверклокувањето е исклучено.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Вклучи</string>
+  <string name="oc_keep_normal">Нормална брзина</string>
+</resources>

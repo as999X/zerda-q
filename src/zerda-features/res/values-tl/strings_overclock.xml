@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Pinapatakbo ng overclocking ang processor nang lampas sa limitasyong itinakda ng gumawa. Maaari itong magdulot ng pag-hang, pagkawala ng mga file at, sa bihirang kaso, permanenteng pagkasira ng device.</string>
+  <string name="oc_warn_backup">I-back up muna ang iyong mga file.</string>
+  <string name="oc_warn_gpu">Kung may makita kang mga guhit o maling kulay sa screen, i-off ito kaagad.</string>
+  <string name="oc_warn_charger">Umiinit ang baterya kapag naka-overclock habang nagcha-charge. Huwag iwan ang device sa ilalim ng unan o sa arawan.</string>
+  <string name="oc_note_hot">Umabot sa %1$d °C ang temperatura. Bumalik na ang normal na bilis.</string>
+  <string name="oc_note_crash">Biglang huminto ang device. In-off na ang overclocking.</string>
+  <string name="oc_turn_on">I-on</string>
+  <string name="oc_keep_normal">Normal na bilis</string>
+</resources>

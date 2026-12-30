@@ -1,0 +1,113 @@
+# Zerda-Q: touch interface (AROMA Installer, Apache-2.0).
+ini_set("rom_name", "Zerda-Q");
+ini_set("rom_version", "0.4 alpha");
+ini_set("rom_author", "as999");
+ini_set("rom_device", "Galaxy Tab 3 Lite");
+ini_set("rom_date", "December 2026");
+fontresload("0", "ttf/Roboto-Regular.ttf", "12");
+fontresload("1", "ttf/Roboto-Regular.ttf", "14");
+theme("miui4");
+
+pleasewait("Looking at the tablet...");
+exec("/tmp/zq/busybox", "sh", "/tmp/zq/zerda-q.sh", "probe");
+if prop("probe.prop", "device") != "yes" then
+  alert("Another device", "This is not a Galaxy Tab 3 Lite SM-T110 or SM-T111. Nothing was changed.", "@alert", "Leave");
+  exit("");
+endif;
+
+gotolabel("menu");
+ini_set("text_next", "Next");
+ini_set("icon_next", "@next");
+menubox("Zerda-Q", "One UI 2.0, Android 10\nOn the tablet now: <b>" + prop("probe.prop", "now") + "</b>", "@welcome", "main.prop",
+  "Clean installation", "Programs and settings are erased. Coming from another system: this one", "@install",
+  "Update", "Zerda-Q is already installed: programs and settings stay", "@update",
+  "Leave", "Change nothing", "@back");
+if prop("main.prop", "selected") == "3" then exit(""); endif;
+setvar("mode", "clean");
+if prop("main.prop", "selected") == "2" then
+  if prop("probe.prop", "update") != "yes" then
+    alert("Not possible", "Zerda-Q is not on this tablet yet. Coming from another system only the clean installation works.", "@alert");
+    back("1");
+  endif;
+  setvar("mode", "update");
+endif;
+
+checkbox("Programs", "What is switched off here is left out.", "@apps", "programs.prop",
+  "Aurora Store", "Programs from Google Play without an account. Kept only with microG.", 1,
+  "Via", "Light web browser", 1,
+  "Camera", "The camera program (Snap)", 1,
+  "Calculator", "", 1,
+  "Finder", "Search on the home screen", 1,
+  "Magnifier", "Accessibility tool", 0,
+  "Printing", "Print service and its dialogs", 1,
+  "Accessibility", "Settings for people with disabilities. 27 MB. Its pages in Settings stop working without it", 0,
+  "Small extras", "Video trimmer, Korean font (Korean text then shows as boxes), English smart replies, German and French text selection. 10 MB. Playback stays", 1,
+  "Themes", "Theme store and theme switching. 14 MB. The store may refuse this tablet anyway", 1,
+  "Sound effects", "Equalizer and separate app sound. 8 MB. Their pages in Settings stop working without them", 1,
+  "Storage Manager", "The screen that frees up space. 8 MB", 1);
+
+selectbox("Google services", "Many programs from Google Play ask for one of them.", "@personalize", "google.prop",
+  "microG", "Small and free. Uses little memory", 1,
+  "Google apps from my own package", "Leaves room. You install your package for Android 10 (arm, pico) in TWRP right after this one", 0,
+  "Neither", "Most free memory", 0);
+
+if getvar("mode") == "clean" then
+selectbox("Memory", "Can be changed later in Settings, Zerda features.", "@customize", "memory.prop",
+  "Limit of programs in the recent apps", "Counted by program, however many processes it has", 2,
+  "No limit", "Recommended: a program is closed only when the whole device is choking", 1,
+  "2 programs", "", 0,
+  "4 programs", "", 0,
+  "6 programs", "", 0,
+  "Compressed memory (ZSTD), at most", "It is not set aside: it grows with use. Quick LZ4 memory is off; turn it on in Zerda features", 2,
+  "Off", "Nothing is compressed", 0,
+  "50 MB", "Less memory taken", 0,
+  "100 MB", "Recommended", 1,
+  "300 MB", "More programs stay open, slower to wake", 0);
+endif;
+
+selectbox("Root access", "", "@confirm", "root.prop",
+  "With Magisk", "Needed for System files and other changes later", 1,
+  "Without", "Some banking programs work only without it", 0);
+
+setvar("aurora", prop("programs.prop", "item.0.1")); setvar("via", prop("programs.prop", "item.0.2")); setvar("camera", prop("programs.prop", "item.0.3")); setvar("calc", prop("programs.prop", "item.0.4"));
+setvar("finder", prop("programs.prop", "item.0.5")); setvar("magn", prop("programs.prop", "item.0.6")); setvar("print", prop("programs.prop", "item.0.7"));
+setvar("access", prop("programs.prop", "item.0.8")); setvar("extras", prop("programs.prop", "item.0.9")); setvar("themes", prop("programs.prop", "item.0.10")); setvar("sound", prop("programs.prop", "item.0.11")); setvar("storage", prop("programs.prop", "item.0.12"));
+setvar("google", "microg");
+if prop("google.prop", "selected.0") == "2" then setvar("google", "own"); endif;
+if prop("google.prop", "selected.0") == "3" then setvar("google", "none"); endif;
+setvar("apps", "0"); setvar("fast", "0"); setvar("pool", "100");
+if getvar("mode") == "clean" then
+  if prop("memory.prop", "selected.1") == "2" then setvar("apps", "2"); endif;
+  if prop("memory.prop", "selected.1") == "3" then setvar("apps", "4"); endif;
+  if prop("memory.prop", "selected.1") == "4" then setvar("apps", "6"); endif;
+  if prop("memory.prop", "selected.2") == "1" then setvar("pool", "0"); endif;
+  if prop("memory.prop", "selected.2") == "2" then setvar("pool", "50"); endif;
+  if prop("memory.prop", "selected.2") == "4" then setvar("pool", "300"); endif;
+endif;
+setvar("root", "1");
+if prop("root.prop", "selected.0") == "2" then setvar("root", "0"); endif;
+writetmpfile("choice", "MODE=" + getvar("mode") + "\nAURORA=" + getvar("aurora") + "\nVIA=" + getvar("via") + "\nCAMERA=" + getvar("camera") + "\nCALC=" + getvar("calc") + "\nFINDER=" + getvar("finder") + "\nMAGNIFIER=" + getvar("magn") + "\nPRINT=" + getvar("print") + "\nGOOGLE=" + getvar("google") + "\nAPPS=" + getvar("apps") + "\nFAST=" + getvar("fast") + "\nPOOL=" + getvar("pool") + "\nROOT=" + getvar("root") + "\nACCESS=" + getvar("access") + "\nEXTRAS=" + getvar("extras") + "\nTHEMES=" + getvar("themes") + "\nSOUND=" + getvar("sound") + "\nSTORAGE=" + getvar("storage") + "\n");
+
+setvar("text", "Programs and settings stay.");
+if getvar("mode") == "clean" then
+  setvar("text", "<b>All programs and settings on the tablet are erased.</b>\n\nYour files in the internal storage stay.");
+  if prop("probe.prop", "files") == "erased" then
+    setvar("text", "<b>All programs, settings AND YOUR FILES in the internal storage are erased</b>, because it has to be formatted.\n\nThe memory card is not touched.");
+  endif;
+  if confirm("Erase?", getvar("text") + "\n\nThis cannot be undone. Is there a full TWRP backup on the memory card?", "@alert", "Erase", "Back") == "no" then back("1"); endif;
+endif;
+ini_set("text_next", "Install");
+ini_set("icon_next", "@installbutton");
+viewbox("Ready", getvar("text") + "\n\nThe battery should be at 40% or more. About 15 minutes.\n\nPress <b>Install</b> to begin. Do not switch the tablet off.", "@install");
+ini_set("text_next", "Next");
+ini_set("icon_next", "@next");
+install("Installing", "Do not switch the tablet off.", "@install", "Finished. Press Next.");
+ini_set("text_next", "Finish");
+ini_set("icon_next", "@finish");
+setvar("last", "If a line above began with ERROR, do not restart; read it first.\n\nThe first start takes up to 15 minutes.");
+if getvar("google") == "own" then
+  viewbox("Google package", "Now press Finish, stay in TWRP and install your Google package for <b>Android 10, arm, pico</b>. Restart after that.", "@info");
+else
+  checkviewbox("Finished", getvar("last"), "@info", "Restart now", "1", "restart_it");
+  if getvar("restart_it") == "1" then reboot("onfinish"); endif;
+endif;

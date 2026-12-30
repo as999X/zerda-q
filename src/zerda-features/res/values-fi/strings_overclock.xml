@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Ylikellotus käyttää suoritinta valmistajan asettamien rajojen yli. Se voi aiheuttaa jumiutumisia, tiedostojen menetyksiä ja harvoin laitteen pysyvän vaurioitumisen.</string>
+  <string name="oc_warn_backup">Varmuuskopioi ensin tiedostosi.</string>
+  <string name="oc_warn_gpu">Jos näytöllä näkyy viivoja tai vääriä värejä, poista se heti käytöstä.</string>
+  <string name="oc_warn_charger">Ylikellotus latauksen aikana lämmittää akkua. Älä jätä laitetta tyynyn alle tai aurinkoon.</string>
+  <string name="oc_note_hot">Lämpötila nousi %1$d °C:een. Normaali nopeus palautettiin.</string>
+  <string name="oc_note_crash">Laite pysähtyi odottamatta. Ylikellotus on poistettu käytöstä.</string>
+  <string name="oc_turn_on">Ota käyttöön</string>
+  <string name="oc_keep_normal">Pidä normaali nopeus</string>
+</resources>

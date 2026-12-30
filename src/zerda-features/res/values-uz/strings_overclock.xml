@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Tezlashtirish protsessorni ishlab chiqaruvchi belgilagan chegaradan yuqorida ishlatadi. Qurilma qotib qolishi, fayllar yo‘qolishi va kamdan-kam hollarda butunlay shikastlanishi mumkin.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Avval fayllaringizning zaxira nusxasini oling.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Ekranda chiziqlar yoki noto‘g‘ri ranglar ko‘rinsa, darhol o‘chiring.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Zaryadlash paytida tezlashtirish batareyani qizdiradi. Qurilmani yostiq ostida yoki quyoshda qoldirmang.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Harorat %1$d °C ga yetdi. Oddiy tezlik qaytarildi.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Qurilma kutilmaganda to‘xtadi. Tezlashtirish o‘chirildi.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Yoqish</string>
+  <string name="oc_keep_normal">Oddiy tezlik</string>
+</resources>

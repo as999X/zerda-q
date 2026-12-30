@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">超频会让处理器超出厂商设定的极限运行，可能导致死机、文件丢失，极少数情况下会对设备造成永久损坏。</string>
+  <string name="oc_warn_backup">请先备份您的文件。</string>
+  <string name="oc_warn_gpu">如果屏幕上出现线条或颜色异常，请立即关闭。</string>
+  <string name="oc_warn_charger">充电时超频会使电池发热。请勿将设备放在枕头下或阳光下。</string>
+  <string name="oc_note_hot">温度达到 %1$d °C，已恢复正常速度。</string>
+  <string name="oc_note_crash">设备意外停止运行，超频已关闭。</string>
+  <string name="oc_turn_on">开启</string>
+  <string name="oc_keep_normal">保持正常速度</string>
+</resources>

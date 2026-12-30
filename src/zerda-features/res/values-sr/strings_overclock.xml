@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Оверклоковање покреће процесор изнад граница које је поставио произвођач. Може изазвати блокирање, губитак фајлова и у ретким случајевима трајно оштећење уређаја.</string>
+  <string name="oc_warn_backup">Прво направите резервну копију фајлова.</string>
+  <string name="oc_warn_gpu">Ако на екрану видите линије или погрешне боје, одмах га искључите.</string>
+  <string name="oc_warn_charger">Оверклоковање током пуњења загрева батерију. Не остављајте уређај под јастуком или на сунцу.</string>
+  <string name="oc_note_hot">Температура је достигла %1$d °C. Враћена је нормална брзина.</string>
+  <string name="oc_note_crash">Уређај се неочекивано зауставио. Оверклоковање је искључено.</string>
+  <string name="oc_turn_on">Укључи</string>
+  <string name="oc_keep_normal">Нормална брзина</string>
+</resources>

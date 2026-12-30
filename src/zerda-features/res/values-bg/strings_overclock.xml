@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Овърклокът кара процесора да работи над границите, зададени от производителя. Може да причини блокиране, загуба на файлове и в редки случаи трайна повреда на устройството.</string>
+  <string name="oc_warn_backup">Първо архивирайте файловете си.</string>
+  <string name="oc_warn_gpu">Ако видите линии или грешни цветове на екрана, изключете го незабавно.</string>
+  <string name="oc_warn_charger">Овърклокът по време на зареждане нагрява батерията. Не оставяйте устройството под възглавница или на слънце.</string>
+  <string name="oc_note_hot">Температурата достигна %1$d °C. Нормалната скорост е възстановена.</string>
+  <string name="oc_note_crash">Устройството спря неочаквано. Овърклокът е изключен.</string>
+  <string name="oc_turn_on">Включване</string>
+  <string name="oc_keep_normal">Нормална скорост</string>
+</resources>

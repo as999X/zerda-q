@@ -1,0 +1,45 @@
+# names that differ in One UI 2.0; the common list is zerda-pie's config/debloat.txt
+app/GoogleLocationHistory
+app/TrichromeLibrary
+app/WebViewGoogle
+app/SetupWizardLegalProvider
+app/ImsSettings
+app/EdmSimPinService
+priv-app/SmartCallProvider
+priv-app/ImsLogger
+priv-app/imsservice
+priv-app/ImsTelephonyService
+priv-app/EpdgService
+priv-app/SmartEpdgTestApp
+priv-app/OMCAgent5
+priv-app/EmergencyInfo
+priv-app/PhotoEditor_Q2_Lite
+priv-app/GalaxyAppsWidget_Phone_Dream
+priv-app/PhoneErrService
+priv-app/PreloadInstaller
+priv-app/SDMConfig
+priv-app/CIDManager
+priv-app/Hearingdro_Q
+priv-app/SamsungContactsMigrator
+usr/srec
+tts/lang_SMT
+tee
+lkm_sec_info
+info.extra
+etc/init/powersnd.rc
+# firmware of the S4's Broadcom Wi-Fi chip (the tablet has a Marvell one)
+etc/wifi/bcmdhd_*
+etc/wifi/nvram_*
+# models that mark addresses and dates in texts: Arabic, English, German and French stay
+etc/textclassifier/textclassifier.es.model
+etc/textclassifier/textclassifier.it.model
+etc/textclassifier/textclassifier.ja.model
+etc/textclassifier/textclassifier.ko.model
+etc/textclassifier/textclassifier.nl.model
+etc/textclassifier/textclassifier.pl.model
+etc/textclassifier/textclassifier.pt.model
+etc/textclassifier/textclassifier.ru.model
+etc/textclassifier/textclassifier.th.model
+etc/textclassifier/textclassifier.tr.model
+etc/textclassifier/textclassifier.zh.model
+app/SamsungCalendar

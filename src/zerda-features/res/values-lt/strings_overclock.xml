@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Spartinimas verčia procesorių veikti viršijant gamintojo nustatytas ribas. Dėl to gali strigti įrenginys, dingti failai, o retais atvejais įrenginys gali būti nepataisomai sugadintas.</string>
+  <string name="oc_warn_backup">Pirmiausia pasidarykite atsarginę failų kopiją.</string>
+  <string name="oc_warn_gpu">Jei ekrane matote linijas ar netinkamas spalvas, nedelsdami išjunkite.</string>
+  <string name="oc_warn_charger">Spartinimas įkraunant kaitina akumuliatorių. Nepalikite įrenginio po pagalve ar saulėje.</string>
+  <string name="oc_note_hot">Temperatūra pasiekė %1$d °C. Grąžintas įprastas greitis.</string>
+  <string name="oc_note_crash">Įrenginys netikėtai sustojo. Spartinimas išjungtas.</string>
+  <string name="oc_turn_on">Įjungti</string>
+  <string name="oc_keep_normal">Palikti įprastą greitį</string>
+</resources>

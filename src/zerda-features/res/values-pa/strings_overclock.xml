@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ਓਵਰਕਲਾਕਿੰਗ ਪ੍ਰੋਸੈਸਰ ਨੂੰ ਨਿਰਮਾਤਾ ਦੀ ਤੈਅ ਹੱਦ ਤੋਂ ਉੱਪਰ ਚਲਾਉਂਦੀ ਹੈ। ਇਸ ਨਾਲ ਡਿਵਾਈਸ ਅਟਕ ਸਕਦੀ ਹੈ, ਫਾਈਲਾਂ ਗੁੰਮ ਹੋ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਕਦੇ-ਕਦਾਈਂ ਡਿਵਾਈਸ ਦਾ ਪੱਕਾ ਨੁਕਸਾਨ ਹੋ ਸਕਦਾ ਹੈ।</string>
+  <string name="oc_warn_backup">ਪਹਿਲਾਂ ਆਪਣੀਆਂ ਫਾਈਲਾਂ ਦਾ ਬੈਕਅੱਪ ਲਓ।</string>
+  <string name="oc_warn_gpu">ਜੇ ਸਕ੍ਰੀਨ \'ਤੇ ਲਕੀਰਾਂ ਜਾਂ ਗਲਤ ਰੰਗ ਦਿਸਣ, ਤਾਂ ਇਸਨੂੰ ਤੁਰੰਤ ਬੰਦ ਕਰੋ।</string>
+  <string name="oc_warn_charger">ਚਾਰਜਿੰਗ ਦੌਰਾਨ ਓਵਰਕਲਾਕਿੰਗ ਬੈਟਰੀ ਨੂੰ ਗਰਮ ਕਰਦੀ ਹੈ। ਡਿਵਾਈਸ ਨੂੰ ਸਿਰਹਾਣੇ ਹੇਠਾਂ ਜਾਂ ਧੁੱਪ ਵਿੱਚ ਨਾ ਛੱਡੋ।</string>
+  <string name="oc_note_hot">ਤਾਪਮਾਨ %1$d °C ਤੱਕ ਪਹੁੰਚ ਗਿਆ। ਆਮ ਰਫ਼ਤਾਰ ਵਾਪਸ ਆ ਗਈ ਹੈ।</string>
+  <string name="oc_note_crash">ਡਿਵਾਈਸ ਅਚਾਨਕ ਬੰਦ ਹੋ ਗਈ। ਓਵਰਕਲਾਕਿੰਗ ਬੰਦ ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ।</string>
+  <string name="oc_turn_on">ਚਾਲੂ ਕਰੋ</string>
+  <string name="oc_keep_normal">ਆਮ ਰਫ਼ਤਾਰ ਰੱਖੋ</string>
+</resources>

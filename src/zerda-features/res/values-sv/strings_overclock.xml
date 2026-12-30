@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Överklockning kör processorn över tillverkarens gränser. Det kan orsaka låsningar, förlust av filer och i sällsynta fall permanent skada på enheten.</string>
+  <string name="oc_warn_backup">Säkerhetskopiera dina filer först.</string>
+  <string name="oc_warn_gpu">Om du ser streck eller fel färger på skärmen, stäng av det omedelbart.</string>
+  <string name="oc_warn_charger">Överklockning under laddning värmer batteriet. Lämna inte enheten under en kudde eller i solen.</string>
+  <string name="oc_note_hot">Temperaturen nådde %1$d °C. Normal hastighet gäller igen.</string>
+  <string name="oc_note_crash">Enheten stannade oväntat. Överklockningen har stängts av.</string>
+  <string name="oc_turn_on">Slå på</string>
+  <string name="oc_keep_normal">Behåll normal hastighet</string>
+</resources>

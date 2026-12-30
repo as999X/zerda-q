@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Үдету процессорды өндіруші белгілеген шектен жоғары жұмыс істетеді. Құрылғы қатып қалуы, файлдар жоғалуы және сирек жағдайда біржола бұзылуы мүмкін.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Алдымен файлдарыңыздың сақтық көшірмесін жасаңыз.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Экранда сызықтар немесе бұрыс түстер көрінсе, дереу өшіріңіз.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Зарядтау кезінде үдету батареяны қыздырады. Құрылғыны жастық астында немесе күн көзінде қалдырмаңыз.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Температура %1$d °C-қа жетті. Қалыпты жылдамдық қайтарылды.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Құрылғы кенеттен тоқтады. Үдету өшірілді.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Қосу</string>
+  <string name="oc_keep_normal">Қалыпты жылдамдық</string>
+</resources>

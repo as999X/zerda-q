@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ഓവർക്ലോക്കിംഗ് പ്രോസസറിനെ നിർമ്മാതാവ് നിശ്ചയിച്ച പരിധിക്ക് മുകളിൽ പ്രവർത്തിപ്പിക്കുന്നു. ഇത് ഉപകരണം നിശ്ചലമാകാനും ഫയലുകൾ നഷ്ടപ്പെടാനും അപൂർവമായി സ്ഥിരമായ കേടുപാടിനും കാരണമാകാം.</string>
+  <string name="oc_warn_backup">ആദ്യം നിങ്ങളുടെ ഫയലുകൾ ബാക്കപ്പ് ചെയ്യുക.</string>
+  <string name="oc_warn_gpu">സ്ക്രീനിൽ വരകളോ തെറ്റായ നിറങ്ങളോ കണ്ടാൽ ഉടൻ ഓഫാക്കുക.</string>
+  <string name="oc_warn_charger">ചാർജ് ചെയ്യുമ്പോൾ ഓവർക്ലോക്കിംഗ് ബാറ്ററി ചൂടാക്കുന്നു. ഉപകരണം തലയണയ്ക്കടിയിലോ വെയിലത്തോ വയ്ക്കരുത്.</string>
+  <string name="oc_note_hot">താപനില %1$d °C എത്തി. സാധാരണ വേഗത തിരിച്ചെത്തി.</string>
+  <string name="oc_note_crash">ഉപകരണം അപ്രതീക്ഷിതമായി നിന്നു. ഓവർക്ലോക്കിംഗ് ഓഫാക്കി.</string>
+  <string name="oc_turn_on">ഓണാക്കുക</string>
+  <string name="oc_keep_normal">സാധാരണ വേഗത</string>
+</resources>

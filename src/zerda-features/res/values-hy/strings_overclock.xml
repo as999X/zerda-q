@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Գերարագացումը պրոցեսորն աշխատեցնում է արտադրողի սահմանած սահմաններից բարձր։ Այն կարող է առաջացնել կախումներ, ֆայլերի կորուստ և հազվադեպ՝ սարքի մշտական վնասում։\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Նախ պահուստավորեք ձեր ֆայլերը։\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Եթե էկրանին գծեր կամ սխալ գույներ տեսնեք, անմիջապես անջատեք։\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Լիցքավորման ժամանակ գերարագացումը տաքացնում է մարտկոցը։ Սարքը մի թողեք բարձի տակ կամ արևի տակ։\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Ջերմաստիճանը հասել է %1$d °C։ Սովորական արագությունը վերականգնվել է։\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Սարքն անսպասելիորեն կանգ առավ։ Գերարագացումն անջատվել է։\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Միացնել</string>
+  <string name="oc_keep_normal">Սովորական արագություն</string>
+</resources>

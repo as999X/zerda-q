@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">অভাৰক্লকিঙে প্ৰচেছৰটো নিৰ্মাতাই ধাৰ্য কৰা সীমাতকৈ অধিক গতিত চলায়। ইয়াৰ ফলত ডিভাইচ আটকি যাব পাৰে, ফাইল হেৰাব পাৰে আৰু কেতিয়াবা স্থায়ী ক্ষতি হ\'ব পাৰে।\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">প্ৰথমে আপোনাৰ ফাইলৰ বেকআপ লওক।\nBack up your files first.</string>
+  <string name="oc_warn_gpu">স্ক্ৰীণত ৰেখা বা ভুল ৰং দেখিলে লগে লগে বন্ধ কৰক।\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">চাৰ্জ কৰি থকা অৱস্থাত অভাৰক্লকিঙে বেটাৰী গৰম কৰে। ডিভাইচটো গাৰুৰ তলত বা ৰ\'দত নাৰাখিব।\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">উষ্ণতা %1$d °C পালেগৈ। সাধাৰণ গতি ঘূৰি আহিছে।\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">ডিভাইচটো হঠাতে বন্ধ হ\'ল। অভাৰক্লকিং বন্ধ কৰা হৈছে।\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">অন কৰক</string>
+  <string name="oc_keep_normal">সাধাৰণ গতি</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Navijanje procesorja poganja nad mejami, ki jih je določil proizvajalec. Lahko povzroči zamrznitve, izgubo datotek in v redkih primerih trajno okvaro naprave.</string>
+  <string name="oc_warn_backup">Najprej varnostno kopirajte datoteke.</string>
+  <string name="oc_warn_gpu">Če na zaslonu vidite črte ali napačne barve, ga takoj izklopite.</string>
+  <string name="oc_warn_charger">Navijanje med polnjenjem segreva baterijo. Naprave ne puščajte pod blazino ali na soncu.</string>
+  <string name="oc_note_hot">Temperatura je dosegla %1$d °C. Znova velja običajna hitrost.</string>
+  <string name="oc_note_crash">Naprava se je nepričakovano ustavila. Navijanje je izklopljeno.</string>
+  <string name="oc_turn_on">Vklopi</string>
+  <string name="oc_keep_normal">Običajna hitrost</string>
+</resources>

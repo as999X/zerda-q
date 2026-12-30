@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overclocking pokreće procesor iznad granica koje je postavio proizvođač. Može uzrokovati zamrzavanje, gubitak datoteka i u rijetkim slučajevima trajno oštećenje uređaja.</string>
+  <string name="oc_warn_backup">Prvo napravite sigurnosnu kopiju datoteka.</string>
+  <string name="oc_warn_gpu">Ako na zaslonu vidite crte ili pogrešne boje, odmah ga isključite.</string>
+  <string name="oc_warn_charger">Overclocking tijekom punjenja zagrijava bateriju. Ne ostavljajte uređaj pod jastukom ili na suncu.</string>
+  <string name="oc_note_hot">Temperatura je dosegla %1$d °C. Vraćena je normalna brzina.</string>
+  <string name="oc_note_crash">Uređaj se neočekivano zaustavio. Overclocking je isključen.</string>
+  <string name="oc_turn_on">Uključi</string>
+  <string name="oc_keep_normal">Normalna brzina</string>
+</resources>

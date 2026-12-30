@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ওভারক্লকিং প্রসেসরকে নির্মাতার নির্ধারিত সীমার উপরে চালায়। এতে ডিভাইস আটকে যেতে পারে, ফাইল হারাতে পারে এবং বিরল ক্ষেত্রে ডিভাইসের স্থায়ী ক্ষতি হতে পারে।</string>
+  <string name="oc_warn_backup">আগে আপনার ফাইলের ব্যাকআপ নিন।</string>
+  <string name="oc_warn_gpu">স্ক্রিনে দাগ বা ভুল রং দেখলে সঙ্গে সঙ্গে এটি বন্ধ করুন।</string>
+  <string name="oc_warn_charger">চার্জ করার সময় ওভারক্লকিং ব্যাটারি গরম করে। ডিভাইস বালিশের নিচে বা রোদে রাখবেন না।</string>
+  <string name="oc_note_hot">তাপমাত্রা %1$d °C-এ পৌঁছেছে। স্বাভাবিক গতি ফিরে এসেছে।</string>
+  <string name="oc_note_crash">ডিভাইস হঠাৎ বন্ধ হয়ে গেছে। ওভারক্লকিং বন্ধ করা হয়েছে।</string>
+  <string name="oc_turn_on">চালু করুন</string>
+  <string name="oc_keep_normal">স্বাভাবিক গতি রাখুন</string>
+</resources>

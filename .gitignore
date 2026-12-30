@@ -1,0 +1,16 @@
+*.apk
+*.zip
+*.img
+*.xz
+*.ko
+*.so
+*.jar
+*.dex
+*.odex
+*.vdex
+*.oat
+*.keystore
+*.jks
+*.pem
+*.pk8
+__pycache__/

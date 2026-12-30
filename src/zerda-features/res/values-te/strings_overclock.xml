@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ఓవర్‌క్లాకింగ్ ప్రాసెసర్‌ను తయారీదారు నిర్ణయించిన పరిమితులకు మించి నడుపుతుంది. దీనివల్ల పరికరం స్తంభించవచ్చు, ఫైళ్లు పోవచ్చు, అరుదుగా పరికరానికి శాశ్వత నష్టం కలగవచ్చు.</string>
+  <string name="oc_warn_backup">ముందుగా మీ ఫైళ్లను బ్యాకప్ చేయండి.</string>
+  <string name="oc_warn_gpu">స్క్రీన్‌పై గీతలు లేదా తప్పు రంగులు కనిపిస్తే వెంటనే ఆపివేయండి.</string>
+  <string name="oc_warn_charger">ఛార్జింగ్ సమయంలో ఓవర్‌క్లాకింగ్ బ్యాటరీని వేడెక్కిస్తుంది. పరికరాన్ని దిండు కింద లేదా ఎండలో ఉంచవద్దు.</string>
+  <string name="oc_note_hot">ఉష్ణోగ్రత %1$d °C కి చేరింది. సాధారణ వేగం తిరిగి వచ్చింది.</string>
+  <string name="oc_note_crash">పరికరం అనుకోకుండా ఆగిపోయింది. ఓవర్‌క్లాకింగ్ ఆపివేయబడింది.</string>
+  <string name="oc_turn_on">ఆన్ చేయి</string>
+  <string name="oc_keep_normal">సాధారణ వేగం</string>
+</resources>

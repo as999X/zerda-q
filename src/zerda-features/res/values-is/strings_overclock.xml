@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Yfirklukkun keyrir örgjörvann umfram mörk framleiðandans. Það getur valdið frosti, gagnatapi og í sjaldgæfum tilvikum varanlegum skemmdum á tækinu.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Taktu fyrst öryggisafrit af skránum þínum.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Ef þú sérð línur eða ranga liti á skjánum skaltu slökkva strax.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Yfirklukkun meðan á hleðslu stendur hitar rafhlöðuna. Ekki skilja tækið eftir undir kodda eða í sól.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Hitinn náði %1$d °C. Venjulegur hraði er kominn aftur.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Tækið stöðvaðist óvænt. Slökkt hefur verið á yfirklukkun.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Kveikja</string>
+  <string name="oc_keep_normal">Venjulegur hraði</string>
+</resources>

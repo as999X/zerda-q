@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ඕවර්ක්ලොක් කිරීම නිෂ්පාදකයා නියම කළ සීමාවට වඩා ඉහළින් සකසනය ධාවනය කරයි. උපාංගය හිරවීම, ගොනු නැතිවීම සහ කලාතුරකින් ස්ථිර හානි සිදුවිය හැක.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">පළමුව ඔබේ ගොනු උපස්ථ කරන්න.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">තිරයේ ඉරි හෝ වැරදි වර්ණ පෙනේ නම් වහාම ක්‍රියාවිරහිත කරන්න.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">ආරෝපණය අතරතුර ඕවර්ක්ලොක් කිරීම බැටරිය රත් කරයි. උපාංගය කොට්ටයක් යට හෝ අව්වේ තබන්න එපා.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">උෂ්ණත්වය %1$d °C දක්වා ළඟා විය. සාමාන්‍ය වේගය නැවත පැමිණ ඇත.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">උපාංගය අනපේක්ෂිතව නතර විය. ඕවර්ක්ලොක් ක්‍රියාවිරහිත කර ඇත.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">සක්‍රිය කරන්න</string>
+  <string name="oc_keep_normal">සාමාන්‍ය වේගය</string>
+</resources>

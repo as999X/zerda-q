@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Суръатбахшӣ протсессорро аз ҳудуди муқаррарнамудаи истеҳсолкунанда болотар кор мефармояд. Он метавонад боиси қатшавӣ, гум шудани файлҳо ва дар ҳолатҳои нодир осеби доимии дастгоҳ гардад.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Аввал нусхаи эҳтиётии файлҳоятонро гиред.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Агар дар экран хатҳо ё рангҳои нодуруст бинед, фавран хомӯш кунед.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Суръатбахшӣ ҳангоми барқгирӣ батареяро гарм мекунад. Дастгоҳро зери болишт ё дар офтоб нагузоред.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Ҳарорат ба %1$d °C расид. Суръати муқаррарӣ баргашт.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Дастгоҳ ногаҳон қатъ шуд. Суръатбахшӣ хомӯш карда шуд.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Фаъол кардан</string>
+  <string name="oc_keep_normal">Суръати муқаррарӣ</string>
+</resources>

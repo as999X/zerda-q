@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ओव्हरक्लॉकिंगमुळे प्रोसेसर उत्पादकाने ठरवलेल्या मर्यादेपेक्षा वर चालतो. यामुळे डिव्हाइस अडकू शकते, फाइल्स हरवू शकतात आणि क्वचित डिव्हाइसचे कायमचे नुकसान होऊ शकते.</string>
+  <string name="oc_warn_backup">आधी तुमच्या फाइल्सचा बॅकअप घ्या.</string>
+  <string name="oc_warn_gpu">स्क्रीनवर रेघा किंवा चुकीचे रंग दिसल्यास ते लगेच बंद करा.</string>
+  <string name="oc_warn_charger">चार्जिंग करताना ओव्हरक्लॉकिंगमुळे बॅटरी तापते. डिव्हाइस उशीखाली किंवा उन्हात ठेवू नका.</string>
+  <string name="oc_note_hot">तापमान %1$d °C वर पोहोचले. सामान्य वेग परत आला आहे.</string>
+  <string name="oc_note_crash">डिव्हाइस अचानक बंद पडले. ओव्हरक्लॉकिंग बंद केले आहे.</string>
+  <string name="oc_turn_on">सुरू करा</string>
+  <string name="oc_keep_normal">सामान्य वेग ठेवा</string>
+</resources>

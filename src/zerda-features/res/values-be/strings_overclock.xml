@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Разгон прымушае працэсар працаваць вышэй за межы, устаноўленыя вытворцам. Гэта можа выклікаць завісанні, страту файлаў і ў рэдкіх выпадках незваротнае пашкоджанне прылады.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Спачатку зрабіце рэзервовую копію файлаў.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Калі на экране з’явяцца палосы або няправільныя колеры, адразу выключыце.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Разгон падчас зарадкі награвае акумулятар. Не пакідайце прыладу пад падушкай або на сонцы.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Тэмпература дасягнула %1$d °C. Вернута звычайная хуткасць.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Прылада нечакана спынілася. Разгон выключаны.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Уключыць</string>
+  <string name="oc_keep_normal">Звычайная хуткасць</string>
+</resources>

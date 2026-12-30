@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">O overclock faz o processador funcionar acima dos limites definidos pelo fabricante. Pode causar travamentos, perda de arquivos e, em casos raros, danos permanentes ao aparelho.</string>
+  <string name="oc_warn_backup">Faça antes uma cópia de segurança dos seus arquivos.</string>
+  <string name="oc_warn_gpu">Se você vir linhas ou cores erradas na tela, desative imediatamente.</string>
+  <string name="oc_warn_charger">O overclock durante o carregamento aquece a bateria. Não deixe o aparelho debaixo de um travesseiro nem ao sol.</string>
+  <string name="oc_note_hot">A temperatura chegou a %1$d °C. A velocidade normal voltou.</string>
+  <string name="oc_note_crash">O aparelho parou inesperadamente. O overclock foi desativado.</string>
+  <string name="oc_turn_on">Ativar</string>
+  <string name="oc_keep_normal">Manter velocidade normal</string>
+</resources>

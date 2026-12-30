@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ການເລັ່ງຄວາມໄວເຮັດໃຫ້ໂປຣເຊສເຊີເຮັດວຽກເກີນຂີດຈຳກັດຂອງຜູ້ຜະລິດ. ອາດເຮັດໃຫ້ເຄື່ອງຄ້າງ, ໄຟລ໌ສູນຫາຍ ແລະ ບາງກໍລະນີທີ່ພົບໜ້ອຍ ອຸປະກອນເສຍຫາຍຖາວອນ.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">ສຳຮອງໄຟລ໌ຂອງທ່ານກ່ອນ.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">ຖ້າເຫັນເສັ້ນ ຫຼື ສີຜິດປົກກະຕິເທິງໜ້າຈໍ, ໃຫ້ປິດທັນທີ.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">ການເລັ່ງຄວາມໄວໃນຂະນະສາກເຮັດໃຫ້ແບັດເຕີຣີຮ້ອນ. ຢ່າວາງອຸປະກອນໄວ້ໃຕ້ໝອນ ຫຼື ກາງແດດ.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">ອຸນຫະພູມຮອດ %1$d °C. ກັບສູ່ຄວາມໄວປົກກະຕິແລ້ວ.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">ອຸປະກອນຢຸດກະທັນຫັນ. ປິດການເລັ່ງຄວາມໄວແລ້ວ.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">ເປີດ</string>
+  <string name="oc_keep_normal">ຄວາມໄວປົກກະຕິ</string>
+</resources>

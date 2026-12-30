@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Pretaktovanie prevádzkuje procesor nad limitmi stanovenými výrobcom. Môže spôsobiť zamŕzanie, stratu súborov a v zriedkavých prípadoch trvalé poškodenie zariadenia.</string>
+  <string name="oc_warn_backup">Najprv si zálohujte súbory.</string>
+  <string name="oc_warn_gpu">Ak na obrazovke uvidíte čiary alebo nesprávne farby, okamžite pretaktovanie vypnite.</string>
+  <string name="oc_warn_charger">Pretaktovanie počas nabíjania zahrieva batériu. Nenechávajte zariadenie pod vankúšom ani na slnku.</string>
+  <string name="oc_note_hot">Teplota dosiahla %1$d °C. Obnovená normálna rýchlosť.</string>
+  <string name="oc_note_crash">Zariadenie sa neočakávane zastavilo. Pretaktovanie bolo vypnuté.</string>
+  <string name="oc_turn_on">Zapnúť</string>
+  <string name="oc_keep_normal">Ponechať normálnu</string>
+</resources>

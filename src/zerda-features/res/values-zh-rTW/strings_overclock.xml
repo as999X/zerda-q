@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">超頻會讓處理器超出製造商設定的限制運作，可能導致當機、檔案遺失，少數情況下會對裝置造成永久損壞。</string>
+  <string name="oc_warn_backup">請先備份您的檔案。</string>
+  <string name="oc_warn_gpu">如果螢幕出現線條或顏色異常，請立即關閉。</string>
+  <string name="oc_warn_charger">充電時超頻會使電池發熱。請勿將裝置放在枕頭下或陽光下。</string>
+  <string name="oc_note_hot">溫度達到 %1$d °C，已恢復正常速度。</string>
+  <string name="oc_note_crash">裝置意外停止運作，超頻已關閉。</string>
+  <string name="oc_turn_on">開啟</string>
+  <string name="oc_keep_normal">保持正常速度</string>
+</resources>

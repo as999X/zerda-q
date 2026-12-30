@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Safety texts of the overclock page. Every language of the system has its own values-XX; this one is the fallback. -->
+<resources>
+  <string name="oc_warn_page">Overclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Back up your files first.</string>
+  <string name="oc_warn_gpu">If you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Overclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">The temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">The device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Turn on</string>
+  <string name="oc_keep_normal">Keep normal speed</string>
+  <string name="oc">Overclock</string>
+  <string name="oc_d">Processor at 1387 MHz instead of 1205</string>
+  <string name="oc_switch">CPU at 1387 MHz</string>
+  <string name="oc_s_on">On</string>
+  <string name="oc_s_off">Off</string>
+  <string name="oc_s_testing">Testing the processor</string>
+  <string name="oc_s_hot">Paused: battery hot</string>
+  <string name="oc_s_none">Not supported by this kernel</string>
+  <string name="oc_failed">This processor did not pass at the higher speed, or the device stopped unexpectedly. Turn the switch on again to retry.</string>
+  <string name="oc_ram">RAM clock</string>
+  <string name="oc_ram_off">Normal (533 MHz)</string>
+  <string name="oc_ram_now">About the RAM clock</string>
+  <string name="oc_ram_note">Starts 2 minutes after the tablet starts. New and not yet tried over sleep: if the tablet restarts, it is turned off by itself.</string>
+  <string name="oc_warn_ram">A memory error at a raised clock can damage files and, rarely, stop the system from starting. 663 MHz passed a long test on one tablet and 689 MHz failed; yours may differ.</string>
+</resources>

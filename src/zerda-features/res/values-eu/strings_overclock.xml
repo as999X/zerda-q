@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overclockingak prozesadorea fabrikatzaileak ezarritako mugen gainetik lanarazten du. Blokeoak, fitxategiak galtzea eta, kasu bakanetan, gailuaren kalte iraunkorra eragin ditzake.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Egin lehenik fitxategien babeskopia.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Pantailan marrak edo kolore okerrak ikusten badituzu, itzali berehala.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Kargatzen ari dela overclockingak bateria berotzen du. Ez utzi gailua burko azpian edo eguzkitan.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Tenperatura %1$d °C-ra iritsi da. Abiadura normala itzuli da.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Gailua ustekabean gelditu da. Overclockinga desaktibatu da.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Aktibatu</string>
+  <string name="oc_keep_normal">Abiadura normala</string>
+</resources>

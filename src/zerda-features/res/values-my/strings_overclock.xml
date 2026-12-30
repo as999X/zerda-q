@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overclock သည် ပရိုဆက်ဆာကို ထုတ်လုပ်သူ သတ်မှတ်ထားသော ကန့်သတ်ချက်ထက် ပို၍ လည်ပတ်စေသည်။ စက်ဟန်းခြင်း၊ ဖိုင်များ ပျောက်ဆုံးခြင်းနှင့် ရံဖန်ရံခါ စက်အပြီးပျက်စီးခြင်း ဖြစ်နိုင်သည်။\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">သင့်ဖိုင်များကို အရင် အရန်သိမ်းပါ။\nBack up your files first.</string>
+  <string name="oc_warn_gpu">ဖန်သားပြင်ပေါ်တွင် မျဉ်းကြောင်းများ သို့မဟုတ် အရောင်မှားများ တွေ့ပါက ချက်ချင်းပိတ်ပါ။\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">အားသွင်းနေစဉ် overclock လုပ်ခြင်းသည် ဘက်ထရီကို ပူစေသည်။ စက်ကို ခေါင်းအုံးအောက် သို့မဟုတ် နေပူထဲ မထားပါနှင့်။\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">အပူချိန် %1$d °C ရောက်ပါပြီ။ ပုံမှန်အမြန်နှုန်း ပြန်ဖြစ်ပါပြီ။\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">စက် မမျှော်လင့်ဘဲ ရပ်သွားသည်။ Overclock ကို ပိတ်ထားသည်။\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">ဖွင့်ရန်</string>
+  <string name="oc_keep_normal">ပုံမှန်နှုန်း</string>
+</resources>

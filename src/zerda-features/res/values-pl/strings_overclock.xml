@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Podkręcanie powoduje pracę procesora powyżej limitów ustalonych przez producenta. Może powodować zawieszanie się, utratę plików, a w rzadkich przypadkach trwałe uszkodzenie urządzenia.</string>
+  <string name="oc_warn_backup">Najpierw wykonaj kopię zapasową plików.</string>
+  <string name="oc_warn_gpu">Jeśli zobaczysz na ekranie linie lub błędne kolory, natychmiast wyłącz podkręcanie.</string>
+  <string name="oc_warn_charger">Podkręcanie podczas ładowania nagrzewa baterię. Nie zostawiaj urządzenia pod poduszką ani na słońcu.</string>
+  <string name="oc_note_hot">Temperatura osiągnęła %1$d °C. Przywrócono normalną prędkość.</string>
+  <string name="oc_note_crash">Urządzenie nieoczekiwanie się zatrzymało. Podkręcanie wyłączono.</string>
+  <string name="oc_turn_on">Włącz</string>
+  <string name="oc_keep_normal">Normalna prędkość</string>
+</resources>

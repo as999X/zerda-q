@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overklokking kjører prosessoren over produsentens grenser. Det kan føre til frysing, tap av filer og i sjeldne tilfeller varig skade på enheten.</string>
+  <string name="oc_warn_backup">Sikkerhetskopier filene dine først.</string>
+  <string name="oc_warn_gpu">Hvis du ser streker eller feil farger på skjermen, må du slå det av umiddelbart.</string>
+  <string name="oc_warn_charger">Overklokking under lading varmer opp batteriet. Ikke legg enheten under en pute eller i solen.</string>
+  <string name="oc_note_hot">Temperaturen nådde %1$d °C. Normal hastighet er tilbake.</string>
+  <string name="oc_note_crash">Enheten stoppet uventet. Overklokking er slått av.</string>
+  <string name="oc_turn_on">Slå på</string>
+  <string name="oc_keep_normal">Behold normal hastighet</string>
+</resources>

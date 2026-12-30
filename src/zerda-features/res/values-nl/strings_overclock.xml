@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Overklokken laat de processor boven de grenzen van de fabrikant werken. Het kan vastlopers, verlies van bestanden en in zeldzame gevallen blijvende schade aan het apparaat veroorzaken.</string>
+  <string name="oc_warn_backup">Maak eerst een back-up van uw bestanden.</string>
+  <string name="oc_warn_gpu">Ziet u strepen of verkeerde kleuren op het scherm, schakel het dan onmiddellijk uit.</string>
+  <string name="oc_warn_charger">Overklokken tijdens het opladen verhit de batterij. Laat het apparaat niet onder een kussen of in de zon liggen.</string>
+  <string name="oc_note_hot">De temperatuur bereikte %1$d °C. De normale snelheid is terug.</string>
+  <string name="oc_note_crash">Het apparaat stopte onverwacht. Overklokken is uitgeschakeld.</string>
+  <string name="oc_turn_on">Inschakelen</string>
+  <string name="oc_keep_normal">Normale snelheid houden</string>
+</resources>

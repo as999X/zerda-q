@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Tizleşdirmek prosessory öndürijiniň kesgitlän çäginden ýokarda işledýär. Enjam doňup, faýllar ýitip we seýrek ýagdaýda enjama hemişelik zeper ýetip biler.\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">Ilki faýllaryňyzyň ätiýaçlyk nusgasyny alyň.\nBack up your files first.</string>
+  <string name="oc_warn_gpu">Ekranda çyzyklar ýa-da nädogry reňkler görseňiz, derrew öçüriň.\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">Zarýad berilýärkä tizleşdirmek batareýany gyzdyrýar. Enjamy ýassygyň astynda ýa-da günde goýmaň.\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">Temperatura %1$d °C ýetdi. Adaty tizlik dikeldildi.\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">Enjam garaşylmadyk ýagdaýda togtady. Tizleşdirmek öçürildi.\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">Ýak</string>
+  <string name="oc_keep_normal">Adaty tizlik</string>
+</resources>

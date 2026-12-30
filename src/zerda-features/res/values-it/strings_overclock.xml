@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">L’overclock fa funzionare il processore oltre i limiti stabiliti dal produttore. Può causare blocchi, perdita di file e, in rari casi, danni permanenti al dispositivo.</string>
+  <string name="oc_warn_backup">Prima esegui il backup dei file.</string>
+  <string name="oc_warn_gpu">Se vedi righe o colori errati sullo schermo, disattivalo immediatamente.</string>
+  <string name="oc_warn_charger">L’overclock durante la ricarica scalda la batteria. Non lasciare il dispositivo sotto un cuscino o al sole.</string>
+  <string name="oc_note_hot">La temperatura ha raggiunto %1$d °C. È tornata la velocità normale.</string>
+  <string name="oc_note_crash">Il dispositivo si è arrestato in modo imprevisto. L’overclock è stato disattivato.</string>
+  <string name="oc_turn_on">Attiva</string>
+  <string name="oc_keep_normal">Mantieni velocità normale</string>
+</resources>

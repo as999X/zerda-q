@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.zerda.features" android:versionCode="8" android:versionName="3.1">
+  <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.BLUETOOTH"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+  <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+  <application android:label="Zerda features" android:icon="@mipmap/icon" android:allowBackup="false" android:hasCode="true"
+      android:theme="@android:style/Theme.DeviceDefault.Settings">
+    <activity android:name=".Main" android:label="Zerda features" android:exported="true">
+      <intent-filter android:priority="1"><action android:name="com.android.settings.action.IA_SETTINGS"/></intent-filter>
+      <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.homepage"/>
+      <meta-data android:name="com.samsung.android.settings.menu.group" android:value="group2"/>
+      <meta-data android:name="com.android.settings.support" android:value="GLOBAL"/>
+      <meta-data android:name="com.android.settings.tileid" android:value="zerda_settings"/>
+      <meta-data android:name="com.android.settings.icon" android:resource="@mipmap/icon"/>
+      <meta-data android:name="com.android.settings.title" android:value="Zerda features"/>
+      <meta-data android:name="com.android.settings.summary" android:resource="@string/perf_d"/>
+    </activity>
+    <activity android:name=".Performance" android:label="@string/perf" android:parentActivityName=".Main" android:exported="false"/>
+    <activity android:name=".Overclock" android:label="@string/oc" android:parentActivityName=".Main" android:exported="false" android:launchMode="singleTop"/>
+    <activity android:name=".Awake" android:label="@string/awake" android:parentActivityName=".Main" android:exported="false"/>
+    <activity android:name=".Test" android:label="@string/test" android:parentActivityName=".Main" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden"/>
+    <activity android:name=".Full" android:exported="false" android:screenOrientation="nosensor" android:configChanges="orientation|screenSize|keyboardHidden" android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen"/>
+  </application>
+</manifest>

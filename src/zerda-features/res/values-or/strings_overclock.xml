@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ଓଭରକ୍ଲକିଂ ପ୍ରୋସେସରକୁ ନିର୍ମାତାଙ୍କ ସୀମାଠାରୁ ଅଧିକରେ ଚଲାଏ। ଏହା ଯୋଗୁଁ ଡିଭାଇସ ଅଟକିପାରେ, ଫାଇଲ ହଜିପାରେ ଏବଂ କ୍ୱଚିତ ସ୍ଥାୟୀ କ୍ଷତି ହୋଇପାରେ।\nOverclocking runs the processor above the limits set by the manufacturer. It can cause freezes, loss of files and, in rare cases, permanent damage to the device.</string>
+  <string name="oc_warn_backup">ପ୍ରଥମେ ଆପଣଙ୍କ ଫାଇଲର ବ୍ୟାକଅପ ନିଅନ୍ତୁ।\nBack up your files first.</string>
+  <string name="oc_warn_gpu">ସ୍କ୍ରିନରେ ଗାର କିମ୍ବା ଭୁଲ ରଙ୍ଗ ଦେଖିଲେ ତୁରନ୍ତ ବନ୍ଦ କରନ୍ତୁ।\nIf you see lines or wrong colours on the screen, turn it off immediately.</string>
+  <string name="oc_warn_charger">ଚାର୍ଜିଂ ସମୟରେ ଓଭରକ୍ଲକିଂ ବ୍ୟାଟେରୀକୁ ଗରମ କରେ। ଡିଭାଇସକୁ ତକିଆ ତଳେ କିମ୍ବା ଖରାରେ ରଖନ୍ତୁ ନାହିଁ।\nOverclocking while charging heats the battery. Do not leave the device under a pillow or in the sun.</string>
+  <string name="oc_note_hot">ତାପମାତ୍ରା %1$d °C ରେ ପହଞ୍ଚିଲା। ସାଧାରଣ ଗତି ଫେରିଆସିଛି।\nThe temperature reached %1$d °C. The normal speed is back.</string>
+  <string name="oc_note_crash">ଡିଭାଇସ ହଠାତ୍ ବନ୍ଦ ହୋଇଗଲା। ଓଭରକ୍ଲକିଂ ବନ୍ଦ କରାଯାଇଛି।\nThe device stopped unexpectedly. Overclocking has been turned off.</string>
+  <string name="oc_turn_on">ଚାଲୁ କରନ୍ତୁ</string>
+  <string name="oc_keep_normal">ସାଧାରଣ ଗତି</string>
+</resources>

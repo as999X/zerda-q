@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">اورکلاک پردازنده را فراتر از حدود تعیین‌شده توسط سازنده به کار می‌اندازد. ممکن است باعث هنگ کردن، از دست رفتن فایل‌ها و در موارد نادر آسیب دائمی به دستگاه شود.</string>
+  <string name="oc_warn_backup">ابتدا از فایل‌های خود پشتیبان بگیرید.</string>
+  <string name="oc_warn_gpu">اگر روی صفحه خط یا رنگ نادرست دیدید، فوراً آن را خاموش کنید.</string>
+  <string name="oc_warn_charger">اورکلاک هنگام شارژ باتری را گرم می‌کند. دستگاه را زیر بالش یا در آفتاب نگذارید.</string>
+  <string name="oc_note_hot">دما به %1$d درجه سانتی‌گراد رسید. سرعت عادی برگشت.</string>
+  <string name="oc_note_crash">دستگاه ناگهان متوقف شد. اورکلاک خاموش شد.</string>
+  <string name="oc_turn_on">روشن کردن</string>
+  <string name="oc_keep_normal">سرعت عادی بماند</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Ép xung làm bộ xử lý chạy vượt giới hạn do nhà sản xuất đặt ra. Việc này có thể gây treo máy, mất tệp và trong một số ít trường hợp làm hỏng thiết bị vĩnh viễn.</string>
+  <string name="oc_warn_backup">Hãy sao lưu tệp của bạn trước.</string>
+  <string name="oc_warn_gpu">Nếu thấy vệt kẻ hoặc màu sai trên màn hình, hãy tắt ngay.</string>
+  <string name="oc_warn_charger">Ép xung khi đang sạc làm pin nóng lên. Không để thiết bị dưới gối hoặc ngoài nắng.</string>
+  <string name="oc_note_hot">Nhiệt độ đã đạt %1$d °C. Đã trở lại tốc độ bình thường.</string>
+  <string name="oc_note_crash">Thiết bị dừng đột ngột. Đã tắt ép xung.</string>
+  <string name="oc_turn_on">Bật</string>
+  <string name="oc_keep_normal">Giữ tốc độ thường</string>
+</resources>

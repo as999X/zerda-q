@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ઓવરક્લૉકિંગ પ્રોસેસરને ઉત્પાદકે નક્કી કરેલી મર્યાદાથી ઉપર ચલાવે છે. તેનાથી ડિવાઇસ અટકી શકે, ફાઇલો ગુમ થઈ શકે અને ભાગ્યે જ ડિવાઇસને કાયમી નુકસાન થઈ શકે.</string>
+  <string name="oc_warn_backup">પહેલાં તમારી ફાઇલોનો બૅકઅપ લો.</string>
+  <string name="oc_warn_gpu">સ્ક્રીન પર લીટીઓ કે ખોટા રંગ દેખાય તો તેને તરત બંધ કરો.</string>
+  <string name="oc_warn_charger">ચાર્જિંગ વખતે ઓવરક્લૉકિંગ બૅટરીને ગરમ કરે છે. ડિવાઇસને ઓશીકા નીચે કે તડકામાં ન રાખો.</string>
+  <string name="oc_note_hot">તાપમાન %1$d °C સુધી પહોંચ્યું. સામાન્ય ઝડપ પાછી આવી છે.</string>
+  <string name="oc_note_crash">ડિવાઇસ અચાનક બંધ થઈ ગયું. ઓવરક્લૉકિંગ બંધ કરવામાં આવ્યું છે.</string>
+  <string name="oc_turn_on">ચાલુ કરો</string>
+  <string name="oc_keep_normal">સામાન્ય ઝડપ રાખો</string>
+</resources>

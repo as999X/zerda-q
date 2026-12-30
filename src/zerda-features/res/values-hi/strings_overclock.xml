@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ओवरक्लॉकिंग प्रोसेसर को निर्माता की तय सीमा से ऊपर चलाती है। इससे डिवाइस अटक सकता है, फ़ाइलें खो सकती हैं और कुछ दुर्लभ मामलों में डिवाइस को स्थायी नुकसान हो सकता है।</string>
+  <string name="oc_warn_backup">पहले अपनी फ़ाइलों का बैकअप लें।</string>
+  <string name="oc_warn_gpu">अगर स्क्रीन पर लकीरें या गलत रंग दिखें, तो इसे तुरंत बंद करें।</string>
+  <string name="oc_warn_charger">चार्जिंग के दौरान ओवरक्लॉकिंग से बैटरी गर्म होती है। डिवाइस को तकिए के नीचे या धूप में न छोड़ें।</string>
+  <string name="oc_note_hot">तापमान %1$d °C तक पहुँच गया। सामान्य गति वापस आ गई है।</string>
+  <string name="oc_note_crash">डिवाइस अचानक बंद हो गया। ओवरक्लॉकिंग बंद कर दी गई है।</string>
+  <string name="oc_turn_on">चालू करें</string>
+  <string name="oc_keep_normal">सामान्य गति रखें</string>
+</resources>

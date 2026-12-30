@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Pārtaktēšana liek procesoram darboties virs ražotāja noteiktajām robežām. Tā var izraisīt sastingšanu, failu zudumu un retos gadījumos neatgriezenisku ierīces bojājumu.</string>
+  <string name="oc_warn_backup">Vispirms izveidojiet failu rezerves kopiju.</string>
+  <string name="oc_warn_gpu">Ja ekrānā redzat svītras vai nepareizas krāsas, nekavējoties izslēdziet.</string>
+  <string name="oc_warn_charger">Pārtaktēšana uzlādes laikā silda akumulatoru. Neatstājiet ierīci zem spilvena vai saulē.</string>
+  <string name="oc_note_hot">Temperatūra sasniedza %1$d °C. Atjaunots parastais ātrums.</string>
+  <string name="oc_note_crash">Ierīce negaidīti apstājās. Pārtaktēšana ir izslēgta.</string>
+  <string name="oc_turn_on">Ieslēgt</string>
+  <string name="oc_keep_normal">Parastais ātrums</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">ಓವರ್‌ಕ್ಲಾಕಿಂಗ್ ಪ್ರೊಸೆಸರ್ ಅನ್ನು ತಯಾರಕರು ನಿಗದಿಪಡಿಸಿದ ಮಿತಿಗಿಂತ ಹೆಚ್ಚಾಗಿ ಓಡಿಸುತ್ತದೆ. ಇದರಿಂದ ಸಾಧನ ಸ್ಥಗಿತಗೊಳ್ಳಬಹುದು, ಫೈಲ್‌ಗಳು ಕಳೆದುಹೋಗಬಹುದು ಮತ್ತು ಅಪರೂಪವಾಗಿ ಶಾಶ್ವತ ಹಾನಿಯಾಗಬಹುದು.</string>
+  <string name="oc_warn_backup">ಮೊದಲು ನಿಮ್ಮ ಫೈಲ್‌ಗಳ ಬ್ಯಾಕಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.</string>
+  <string name="oc_warn_gpu">ಪರದೆಯಲ್ಲಿ ಗೆರೆಗಳು ಅಥವಾ ತಪ್ಪು ಬಣ್ಣಗಳು ಕಂಡರೆ ತಕ್ಷಣ ಆಫ್ ಮಾಡಿ.</string>
+  <string name="oc_warn_charger">ಚಾರ್ಜ್ ಮಾಡುವಾಗ ಓವರ್‌ಕ್ಲಾಕಿಂಗ್ ಬ್ಯಾಟರಿಯನ್ನು ಬಿಸಿ ಮಾಡುತ್ತದೆ. ಸಾಧನವನ್ನು ದಿಂಬಿನ ಕೆಳಗೆ ಅಥವಾ ಬಿಸಿಲಿನಲ್ಲಿ ಬಿಡಬೇಡಿ.</string>
+  <string name="oc_note_hot">ತಾಪಮಾನ %1$d °C ತಲುಪಿದೆ. ಸಾಮಾನ್ಯ ವೇಗ ಮರಳಿದೆ.</string>
+  <string name="oc_note_crash">ಸಾಧನ ಅನಿರೀಕ್ಷಿತವಾಗಿ ನಿಂತಿತು. ಓವರ್‌ಕ್ಲಾಕಿಂಗ್ ಆಫ್ ಮಾಡಲಾಗಿದೆ.</string>
+  <string name="oc_turn_on">ಆನ್ ಮಾಡಿ</string>
+  <string name="oc_keep_normal">ಸಾಮಾನ್ಯ ವೇಗ</string>
+</resources>

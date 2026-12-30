@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="oc_warn_page">Mbingarkimi e vë procesorin të punojë mbi kufijtë e caktuar nga prodhuesi. Mund të shkaktojë ngrirje, humbje skedarësh dhe, në raste të rralla, dëmtim të përhershëm të pajisjes.</string>
+  <string name="oc_warn_backup">Bëni më parë një kopje rezervë të skedarëve.</string>
+  <string name="oc_warn_gpu">Nëse shihni vija ose ngjyra të gabuara në ekran, çaktivizojeni menjëherë.</string>
+  <string name="oc_warn_charger">Mbingarkimi gjatë karikimit e nxeh baterinë. Mos e lini pajisjen nën jastëk ose në diell.</string>
+  <string name="oc_note_hot">Temperatura arriti %1$d °C. U kthye shpejtësia normale.</string>
+  <string name="oc_note_crash">Pajisja ndaloi papritur. Mbingarkimi u çaktivizua.</string>
+  <string name="oc_turn_on">Aktivizo</string>
+  <string name="oc_keep_normal">Shpejtësia normale</string>
+</resources>
